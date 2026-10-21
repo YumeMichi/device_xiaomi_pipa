@@ -164,3 +164,4 @@ TARGET_USERIMAGES_USE_F2FS := true
 
 # SEPolicy
 -include device/xiaomi/pipa/sepolicy/pipa-sepolicy.mk
+-include hardware/xiaomi/sepolicy/qti/SEPolicy.mk

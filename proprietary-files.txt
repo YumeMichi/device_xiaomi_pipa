@@ -418,6 +418,9 @@ vendor/etc/qdcm_calib_data_xiaomi_m82_36_02_0a_video_mode_dual_dsi_dphy_panel.xm
 vendor/etc/qdcm_calib_data_xiaomi_m82_42_02_0b_video_mode_dual_dsi_dphy_panel.xml|731bc22582595787558cb648da83eea6bfa9546d
 vendor/etc/tunings.txt|49dbb961af0131f28a65d6e05b245145f92f5f1e
 
+# Face unlock - MIUI
+product/app/Biometric/Biometric.apk:vendor/etc/faceunlock/resources.zip|201e9a27037606350da564d5d35a2ef52a2e01b0
+
 # FASTCV
 vendor/lib/rfsa/adsp/libapps_mem_heap.so
 vendor/lib/rfsa/adsp/libdspCV_skel.so

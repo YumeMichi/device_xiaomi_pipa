@@ -25,4 +25,7 @@
     <!-- Whether to show the "glanceable hub" settings. -->
     <bool name="config_show_glanceable_hub_toggle_setting">true</bool>
 
+    <!-- Whether Settings should open a separate camera preview during face enrollment -->
+    <bool name="config_face_enroll_hal_owns_camera">true</bool>
+
 </resources>
